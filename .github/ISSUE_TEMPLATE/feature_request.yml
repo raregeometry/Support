@@ -9,16 +9,13 @@ body:
       label: Product
       description: Which kit is this for?
       options:
-        - All In One Prefab Builder Kit
-        - All In One Interaction Kit
-        - All In One Save Kit
-        - All In One Game Settings & Menu Kit
-        - All In One Runtime Building Kit
-        - All In One Bug Report Kit
-        - All In One Surface Footstep Kit
-        - All In One Tutorial Kit
-        - All In One Hit Feedback Kit
-        - All In One Waypoint & Minimap Kit
+        - Snapbuild
+        - Shipready
+        - Bearing
+        - Interactra
+        - Responsive FX
+        - Photoworthy
+        - All In One Prefab Builder Kit (Snapbuild 1.0)
     validations:
       required: true
   - type: textarea

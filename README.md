@@ -2,6 +2,10 @@
 
 This repository is the support channel for the Unity kits published by Rare Geometry.
 
+## Ask on Discord
+
+For questions, quick help and ideas, join the [Rare Geometry Discord](https://discord.gg/AmpBDxRAKu). Bugs confirmed there are tracked here.
+
 ## Report a bug
 
 Open a [bug report](https://github.com/raregeometry/Support/issues/new?template=bug_report.yml). The form asks for everything needed to reproduce the problem. For ideas and improvements, use the [feature request](https://github.com/raregeometry/Support/issues/new?template=feature_request.yml) form. For setup and usage questions, use [Discussions](https://github.com/raregeometry/Support/discussions).
@@ -28,13 +32,10 @@ Support covers bugs in the kits themselves and questions about setting them up a
 
 ## Documentation
 
-- All In One Prefab Builder Kit: https://raregeometry.github.io/prefab-builder/docs/
-- All In One Interaction Kit: https://raregeometry.github.io/interaction-kit/docs/
-- All In One Save Kit: https://raregeometry.github.io/save-kit/docs/
-- All In One Game Settings & Menu Kit: https://raregeometry.github.io/settings-menu-kit/docs/
-- All In One Runtime Building Kit: https://raregeometry.github.io/runtime-building-kit/docs/
-- All In One Bug Report Kit: https://raregeometry.github.io/bug-report-kit/docs/
-- All In One Surface Footstep Kit: https://raregeometry.github.io/footstep-kit/docs/
-- All In One Tutorial Kit: https://raregeometry.github.io/tutorial-kit/docs/
-- All In One Hit Feedback Kit: https://raregeometry.github.io/hit-feedback-kit/docs/
-- All In One Waypoint & Minimap Kit: https://raregeometry.github.io/waypoint-minimap-kit/docs/
+- Snapbuild: https://raregeometry.github.io/snapbuild/docs/
+- Shipready: https://raregeometry.github.io/shipready/docs/
+- Bearing: https://raregeometry.github.io/bearing/docs/
+- Interactra: https://raregeometry.github.io/interactra/docs/
+- Responsive FX: https://raregeometry.github.io/responsive-fx/docs/
+- Photoworthy: https://raregeometry.github.io/photoworthy/docs/
+- All In One Prefab Builder Kit (Snapbuild 1.0): https://raregeometry.github.io/prefab-builder/docs/
