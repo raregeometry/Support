@@ -38,4 +38,4 @@ Support covers bugs in the kits themselves and questions about setting them up a
 - Interactra: https://raregeometry.github.io/interactra/docs/
 - Responsive FX: https://raregeometry.github.io/responsive-fx/docs/
 - Photoworthy: https://raregeometry.github.io/photoworthy/docs/
-- All In One Prefab Builder Kit (Snapbuild 1.0): https://raregeometry.github.io/prefab-builder/docs/
+- Snapbuild 1.0, before the rename: https://raregeometry.github.io/prefab-builder/docs/

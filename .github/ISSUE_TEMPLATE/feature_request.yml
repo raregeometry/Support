@@ -15,7 +15,7 @@ body:
         - Interactra
         - Responsive FX
         - Photoworthy
-        - All In One Prefab Builder Kit (Snapbuild 1.0)
+        - Snapbuild 1.0 (before the rename)
     validations:
       required: true
   - type: textarea
